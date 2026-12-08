@@ -1,3 +1,2 @@
 1# Write your MySQL query statement below
-2SELECT teacher_id, COUNT(DISTINCT subject_id) AS cnt
-3FROM Teacher GROUP BY teacher_id;
+2select teacher_id, count(distinct subject_id) as cnt from teacher group by teacher_id;
