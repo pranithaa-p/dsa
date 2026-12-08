@@ -1,8 +1,7 @@
-+-------------+------+
-| Column Name | Type |
-+-------------+------+
-| id          | int  |
-| salary      | int  |
-+-------------+------+
-id is the primary key (column with unique values) for this table.
-Each row of this table contains information about the salary of an employee.
+1# Write your MySQL query statement below
+2SELECT (
+3    SELECT DISTINCT salary
+4    FROM Employee
+5    ORDER BY salary DESC
+6    LIMIT 1 OFFSET 1
+7) AS SecondHighestSalary;
