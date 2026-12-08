@@ -1,3 +1,3 @@
-SELECT user_id, name, mail
-FROM Users
-WHERE mail REGEXP '^[a-zA-Z]{1}[a-zA-Z0-9_.-]*@leetcode\.com$'
+1SELECT user_id, name, mail
+2FROM Users
+3WHERE REGEXP_LIKE(mail, '^[A-Za-z][A-Za-z0-9_.-]*@leetcode\.com$', 'c');
