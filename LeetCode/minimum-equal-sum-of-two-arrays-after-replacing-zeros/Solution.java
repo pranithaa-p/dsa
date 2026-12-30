@@ -13,8 +13,8 @@
 13            else sum2+=x;
 14        }
 15
-16        int min1 = zero1+sum1;
-17        int min2 = zero2+sum2;
+16        long min1 = zero1+sum1;
+17        long min2 = zero2+sum2;
 18
 19        if(min1==min2) {
 20            return min1;
