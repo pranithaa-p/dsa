@@ -1,7 +1,7 @@
 1class Solution {
 2    public long minSum(int[] nums1, int[] nums2) {
-3        int zero1 = 0, zero2 = 0;
-4        int sum1 = 0, sum2 = 0;
+3        long zero1 = 0, zero2 = 0;
+4        long sum1 = 0, sum2 = 0;
 5
 6        for(int x: nums1){
 7            if(x==0) zero1++;
